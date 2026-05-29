@@ -93,7 +93,7 @@ export default function S7_Perennisation() {
             style={{
               position: 'absolute', inset: 0, width: '100%', height: '100%',
               objectFit: 'cover', objectPosition: 'center 20%',
-              opacity: 0.22
+              opacity: 0.48
             }}
           />
           {/* Overlay dégradé */}
@@ -107,7 +107,7 @@ export default function S7_Perennisation() {
             position: 'absolute', inset: 0,
             display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 16
           }}>
-            <svg width="280" height="280" viewBox="0 0 260 260"
+            <svg width="440" height="440" viewBox="0 0 260 260"
               aria-label="Mandala Sawa — motifs entrelacés symbolisant la continuité" role="img">
 
               {/* Anneau extérieur tournant */}

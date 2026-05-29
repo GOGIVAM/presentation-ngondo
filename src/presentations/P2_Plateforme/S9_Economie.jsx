@@ -58,12 +58,12 @@ function IconFilter() {
 }
 
 const CARDS = [
-  { Icon: IconBag,    title: 'BOUTIQUE OFFICIELLE',  text: 'Vêtements, accessoires, ouvrages — produits estampillés Ngondo.', proj: '~12 000€/an' },
-  { Icon: IconDoc,    title: 'LICENCES CULTURELLES', text: 'Utilisation autorisée d\'éléments du patrimoine par des tiers.',  proj: '~8 000€/an'  },
-  { Icon: IconAPI,    title: 'API CULTURELLE',        text: 'Accès payant aux données encyclopédiques pour chercheurs.',        proj: '~6 000€/an'  },
-  { Icon: IconTicket, title: 'BILLETTERIE',           text: 'Événements officiels, festival annuel, conférences.',             proj: '~12 000€/an' },
-  { Icon: IconHands,  title: 'ADOPTION DE VILLAGES',  text: 'Mécénat culturel — financement de la documentation locale.',      proj: '~10 000€/an' },
-  { Icon: IconFilter, title: 'PUBLICITÉ MAÎTRISÉE',   text: 'Annonceurs sélectionnés, charte stricte, zéro intrusion.',        proj: '~8 000€/an'  }
+  { Icon: IconBag,    title: 'BOUTIQUE OFFICIELLE',  text: 'Vêtements, accessoires, ouvrages — produits estampillés Ngondo.', proj: '~500 000 Fr/an' },
+  { Icon: IconDoc,    title: 'LICENCES CULTURELLES', text: 'Utilisation autorisée d\'éléments du patrimoine par des tiers.',  proj: '~300 000 Fr/an'  },
+  { Icon: IconAPI,    title: 'API CULTURELLE',        text: 'Accès payant aux données encyclopédiques pour chercheurs.',        proj: '~250 000 Fr/an'  },
+  { Icon: IconTicket, title: 'BILLETTERIE',           text: 'Événements officiels, festival annuel, conférences.',             proj: '~500 000 Fr/an' },
+  { Icon: IconHands,  title: 'ADOPTION DE VILLAGES',  text: 'Mécénat culturel — financement de la documentation locale.',      proj: '~400 000 Fr/an' },
+  { Icon: IconFilter, title: 'PUBLICITÉ MAÎTRISÉE',   text: 'Annonceurs sélectionnés, charte stricte, zéro intrusion.',        proj: '~300 000 Fr/an'  }
 ]
 
 export default function S9_Economie() {
